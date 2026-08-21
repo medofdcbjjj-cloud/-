@@ -1,15 +1,25 @@
+# Dependencies and production output
 node_modules/
 dist/
+
+# Local environment and runtime state
 .env
 .wwebjs_cache/
 temp/
 git-setup.exe
 scripts/backups/
 server/data/
-server/data/*.sqlite
-server/data/*.sqlite-shm
-server/data/*.sqlite-wal
-server/data/whatsapp-session/
-server/data/logs/
-server/data/backups/
 *.log
+
+# Editor and platform artifacts
+.vscode/
+.alcache/
+.alpackages/
+.snapshots/
+.output/
+*.app
+rad.json
+*.g.xlf
+*.bclicense
+*.flf
+TestResults.xml
