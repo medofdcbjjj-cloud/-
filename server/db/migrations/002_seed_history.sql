@@ -1,0 +1,4 @@
+CREATE TABLE data_seeds (
+  name TEXT PRIMARY KEY,
+  applied_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

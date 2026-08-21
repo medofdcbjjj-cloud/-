@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.wwebjs_cache/
+temp/
+git-setup.exe
+scripts/backups/
+server/data/
+server/data/*.sqlite
+server/data/*.sqlite-shm
+server/data/*.sqlite-wal
+server/data/whatsapp-session/
+server/data/logs/
+server/data/backups/
+*.log
